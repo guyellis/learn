@@ -41,7 +41,7 @@
     "husky": "9.1.7",
     "jsdom": "31.0.1",
     "lint-staged": "17.6.3",
-    "prettier": "3.9.10",
+    "prettier": "3.10.2",
     "sass": "1.108.2",
     "typescript": "6.0.3",
     "typescript-eslint": "8.74.0",
